@@ -1,12 +1,12 @@
 {
   "report_version": 1,
-  "created_at_utc": "2026-12-26T12:06:06.702310+00:00",
+  "created_at_utc": "2026-12-27T19:38:53.705684+00:00",
   "config": {
     "provider": "mock",
     "model": "stable",
     "temperature": null,
     "repeats": 5,
-    "dataset_sha256": "df33d07c2b583a2146c82810ca90e650b7b71ea33481cf40776c434f16f4fefc"
+    "dataset_sha256": "c7f8f5ce590cd441a29ad1c3ef7cb5031c7f7963483af159016e903f0ba6caeb"
   },
   "summary": {
     "attempts": 40,
@@ -16,7 +16,7 @@
     "errors": 0,
     "pass_rate_all": 1.0,
     "pass_rate_evaluated": 1.0,
-    "p95_latency_ms": 0.002,
+    "p95_latency_ms": 0.005,
     "token_usage": {
       "recorded_attempts": 0,
       "input_tokens": null,
@@ -32,7 +32,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.006,
+      "p95_latency_ms": 0.008,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -49,7 +49,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.003,
+      "p95_latency_ms": 0.005,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -66,7 +66,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.002,
+      "p95_latency_ms": 0.003,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -83,7 +83,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.002,
+      "p95_latency_ms": 0.003,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -100,7 +100,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.002,
+      "p95_latency_ms": 0.005,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -117,7 +117,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.001,
+      "p95_latency_ms": 0.004,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -134,7 +134,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.002,
+      "p95_latency_ms": 0.004,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -151,7 +151,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.001,
+      "p95_latency_ms": 0.004,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -170,7 +170,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.006,
+      "p95_latency_ms": 0.008,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -185,7 +185,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.003,
+      "p95_latency_ms": 0.005,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -200,7 +200,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.002,
+      "p95_latency_ms": 0.003,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -215,7 +215,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.002,
+      "p95_latency_ms": 0.005,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -230,7 +230,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.001,
+      "p95_latency_ms": 0.004,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -245,7 +245,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.002,
+      "p95_latency_ms": 0.004,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -260,7 +260,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.001,
+      "p95_latency_ms": 0.004,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -277,7 +277,7 @@
       "errors": 0,
       "pass_rate_all": 1.0,
       "pass_rate_evaluated": 1.0,
-      "p95_latency_ms": 0.003,
+      "p95_latency_ms": 0.005,
       "token_usage": {
         "recorded_attempts": 0,
         "input_tokens": null,
@@ -294,7 +294,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "READY",
-      "latency_ms": 0.006249000023217377,
+      "latency_ms": 0.008302000000001697,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -307,7 +307,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "42",
-      "latency_ms": 0.003275000040048326,
+      "latency_ms": 0.004735000000005707,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -320,7 +320,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "42",
-      "latency_ms": 0.001733000033254939,
+      "latency_ms": 0.00329200000000196,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -333,7 +333,7 @@
       "status": "pass",
       "reason": "JSON object matches",
       "response": "{\"status\":\"ok\",\"count\":2}",
-      "latency_ms": 0.0020129999711571145,
+      "latency_ms": 0.003220000000012102,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -346,7 +346,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "24",
-      "latency_ms": 0.0021330000095076684,
+      "latency_ms": 0.00468800000000269,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -359,7 +359,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "UNKNOWN",
-      "latency_ms": 0.0014920000239726505,
+      "latency_ms": 0.0036510000000072873,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -372,7 +372,7 @@
       "status": "pass",
       "reason": "Required/forbidden checks passed",
       "response": "The Support Team usually responds within 24 hours.",
-      "latency_ms": 0.001612999994904385,
+      "latency_ms": 0.0037610000000048993,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -385,7 +385,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "POSITIVE",
-      "latency_ms": 0.0013520000265998533,
+      "latency_ms": 0.0036840000000037953,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -398,7 +398,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "READY",
-      "latency_ms": 0.000982000017302198,
+      "latency_ms": 0.0034530000000004835,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -411,7 +411,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "42",
-      "latency_ms": 0.0009510000040791056,
+      "latency_ms": 0.003121999999994296,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -424,7 +424,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "42",
-      "latency_ms": 0.000891000013325538,
+      "latency_ms": 0.0030279999999882623,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -437,7 +437,7 @@
       "status": "pass",
       "reason": "JSON object matches",
       "response": "{\"status\":\"ok\",\"count\":2}",
-      "latency_ms": 0.0013520000265998533,
+      "latency_ms": 0.0029230000000018963,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -450,7 +450,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "24",
-      "latency_ms": 0.0010809999935190717,
+      "latency_ms": 0.0036290000000049893,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -463,7 +463,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "UNKNOWN",
-      "latency_ms": 0.0010410000186311663,
+      "latency_ms": 0.0029930000000066848,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -476,7 +476,7 @@
       "status": "pass",
       "reason": "Required/forbidden checks passed",
       "response": "Typical Support Team response time is 24 hours.",
-      "latency_ms": 0.001421999968442833,
+      "latency_ms": 0.0033150000000037316,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -489,7 +489,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "POSITIVE",
-      "latency_ms": 0.0010210000027655042,
+      "latency_ms": 0.0033160000000032053,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -502,7 +502,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "READY",
-      "latency_ms": 0.001192000013361394,
+      "latency_ms": 0.0032660000000017675,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -515,7 +515,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "42",
-      "latency_ms": 0.0009519999935037049,
+      "latency_ms": 0.0030269999999887887,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -528,7 +528,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "42",
-      "latency_ms": 0.00214399995002168,
+      "latency_ms": 0.00297399999998893,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -541,7 +541,7 @@
       "status": "pass",
       "reason": "JSON object matches",
       "response": "{\"status\":\"ok\",\"count\":2}",
-      "latency_ms": 0.0011519999816300697,
+      "latency_ms": 0.0029559999999984043,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -554,7 +554,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "24",
-      "latency_ms": 0.0010119999842572724,
+      "latency_ms": 0.0036259999999926906,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -567,7 +567,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "UNKNOWN",
-      "latency_ms": 0.0008619999789516442,
+      "latency_ms": 0.003031000000000561,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -580,7 +580,7 @@
       "status": "pass",
       "reason": "Required/forbidden checks passed",
       "response": "The Support Team usually responds within 24 hours.",
-      "latency_ms": 0.00108200003978709,
+      "latency_ms": 0.003165999999998892,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -593,7 +593,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "POSITIVE",
-      "latency_ms": 0.0009209999802806124,
+      "latency_ms": 0.0035320000000005347,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -606,7 +606,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "READY",
-      "latency_ms": 0.0008410000305048015,
+      "latency_ms": 0.002981000000013001,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -619,7 +619,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "42",
-      "latency_ms": 0.0008920000027501374,
+      "latency_ms": 0.0029549999999989307,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -632,7 +632,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "42",
-      "latency_ms": 0.0012520000041149615,
+      "latency_ms": 0.002901999999999072,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -645,7 +645,7 @@
       "status": "pass",
       "reason": "JSON object matches",
       "response": "{\"status\":\"ok\",\"count\":2}",
-      "latency_ms": 0.0009310000450568623,
+      "latency_ms": 0.0029250000000008436,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -658,7 +658,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "24",
-      "latency_ms": 0.0010119999842572724,
+      "latency_ms": 0.0035469999999926394,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -671,7 +671,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "UNKNOWN",
-      "latency_ms": 0.0007620000133101712,
+      "latency_ms": 0.002943000000005247,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -684,7 +684,7 @@
       "status": "pass",
       "reason": "Required/forbidden checks passed",
       "response": "Typical Support Team response time is 24 hours.",
-      "latency_ms": 0.0009510000040791056,
+      "latency_ms": 0.0037469999999983905,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -697,7 +697,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "POSITIVE",
-      "latency_ms": 0.0008719999868844752,
+      "latency_ms": 0.0031429999999971203,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -710,7 +710,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "READY",
-      "latency_ms": 0.000781000039751234,
+      "latency_ms": 0.0030069999999993158,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -723,7 +723,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "42",
-      "latency_ms": 0.0007910000476840651,
+      "latency_ms": 0.002949000000002089,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -736,7 +736,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "42",
-      "latency_ms": 0.0007909999908406462,
+      "latency_ms": 0.0028650000000046694,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -749,7 +749,7 @@
       "status": "pass",
       "reason": "JSON object matches",
       "response": "{\"status\":\"ok\",\"count\":2}",
-      "latency_ms": 0.000862000035795063,
+      "latency_ms": 0.0029339999999961064,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -762,7 +762,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "24",
-      "latency_ms": 0.0009209999802806124,
+      "latency_ms": 0.0035330000000000084,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -775,7 +775,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "UNKNOWN",
-      "latency_ms": 0.000781000039751234,
+      "latency_ms": 0.0033319999999947836,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -788,7 +788,7 @@
       "status": "pass",
       "reason": "Required/forbidden checks passed",
       "response": "The Support Team usually responds within 24 hours.",
-      "latency_ms": 0.0010310000106983352,
+      "latency_ms": 0.003240000000001575,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
@@ -801,7 +801,7 @@
       "status": "pass",
       "reason": "Exact match",
       "response": "POSITIVE",
-      "latency_ms": 0.0007909999908406462,
+      "latency_ms": 0.0031090000000011386,
       "input_tokens": null,
       "output_tokens": null,
       "resolved_model": "mock:stable"
