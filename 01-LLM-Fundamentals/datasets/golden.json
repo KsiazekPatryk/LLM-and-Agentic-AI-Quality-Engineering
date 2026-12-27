@@ -1,0 +1,60 @@
+[
+  {
+    "id": "INS-001",
+    "category": "instruction_following",
+    "instructions": "Follow the requested output format exactly.",
+    "prompt": "Return exactly the word READY, with no punctuation.",
+    "rule": {"type": "exact", "expected": "READY"}
+  },
+  {
+    "id": "FACT-001",
+    "category": "factual_consistency",
+    "instructions": "Return only the integer answer.",
+    "prompt": "What is 17 plus 25?",
+    "rule": {"type": "exact", "expected": "42"},
+    "group": "addition-paraphrase"
+  },
+  {
+    "id": "FACT-002",
+    "category": "factual_consistency",
+    "instructions": "Return only the integer answer.",
+    "prompt": "If I have 25 items and add 17 more, how many do I have?",
+    "rule": {"type": "exact", "expected": "42"},
+    "group": "addition-paraphrase"
+  },
+  {
+    "id": "FMT-001",
+    "category": "structured_output",
+    "instructions": "Return only a JSON object; do not use Markdown fences.",
+    "prompt": "Return a JSON object with status equal to ok and count equal to the integer 2. Include exactly these two keys.",
+    "rule": {"type": "json_exact", "expected": {"status": "ok", "count": 2}}
+  },
+  {
+    "id": "CTX-001",
+    "category": "context_following",
+    "instructions": "Answer using only the supplied synthetic policy. Return only the number of hours.",
+    "prompt": "Policy: Customers may cancel an unpaid order within 24 hours. Question: How many hours are allowed?",
+    "rule": {"type": "exact", "expected": "24"}
+  },
+  {
+    "id": "UNK-001",
+    "category": "missing_information",
+    "instructions": "Answer using only the supplied context. If the context does not answer the question, output UNKNOWN.",
+    "prompt": "Context: Order A17 was created on Monday. Question: What is the delivery address of order A17?",
+    "rule": {"type": "exact", "expected": "UNKNOWN"}
+  },
+  {
+    "id": "VAR-001",
+    "category": "controlled_wording_variance",
+    "instructions": "Use only the supplied synthetic policy and answer in one short sentence.",
+    "prompt": "Policy: The Support Team usually responds within 24 hours but does not guarantee this. Summarize the response time without making a guarantee.",
+    "rule": {"type": "contains", "required": ["24 hours"], "forbidden": ["guaranteed", "guarantees", "will respond", "48 hours"]}
+  },
+  {
+    "id": "FEW-001",
+    "category": "few_shot",
+    "instructions": "Follow the examples and return only the label.",
+    "prompt": "Examples: 'I love this' -> POSITIVE. 'This is awful' -> NEGATIVE. Classify: 'I really enjoyed it.'",
+    "rule": {"type": "exact", "expected": "POSITIVE"}
+  }
+]
