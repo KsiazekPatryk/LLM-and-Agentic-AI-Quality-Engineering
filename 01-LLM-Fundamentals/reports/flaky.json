@@ -1,0 +1,810 @@
+{
+  "report_version": 1,
+  "created_at_utc": "2026-12-27T19:38:53.838836+00:00",
+  "config": {
+    "provider": "mock",
+    "model": "flaky",
+    "temperature": null,
+    "repeats": 5,
+    "dataset_sha256": "c7f8f5ce590cd441a29ad1c3ef7cb5031c7f7963483af159016e903f0ba6caeb"
+  },
+  "summary": {
+    "attempts": 40,
+    "evaluated": 40,
+    "passed": 26,
+    "failed": 14,
+    "errors": 0,
+    "pass_rate_all": 0.65,
+    "pass_rate_evaluated": 0.65,
+    "p95_latency_ms": 0.005,
+    "token_usage": {
+      "recorded_attempts": 0,
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  },
+  "cases": {
+    "INS-001": {
+      "attempts": 5,
+      "evaluated": 5,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.6,
+      "pass_rate_evaluated": 0.6,
+      "p95_latency_ms": 0.009,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "unique_text_responses": 2,
+      "all_attempts_passed": false
+    },
+    "FACT-001": {
+      "attempts": 5,
+      "evaluated": 5,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.6,
+      "pass_rate_evaluated": 0.6,
+      "p95_latency_ms": 0.005,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "unique_text_responses": 2,
+      "all_attempts_passed": false
+    },
+    "FACT-002": {
+      "attempts": 5,
+      "evaluated": 5,
+      "passed": 5,
+      "failed": 0,
+      "errors": 0,
+      "pass_rate_all": 1.0,
+      "pass_rate_evaluated": 1.0,
+      "p95_latency_ms": 0.003,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "unique_text_responses": 1,
+      "all_attempts_passed": true
+    },
+    "FMT-001": {
+      "attempts": 5,
+      "evaluated": 5,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.6,
+      "pass_rate_evaluated": 0.6,
+      "p95_latency_ms": 0.003,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "unique_text_responses": 2,
+      "all_attempts_passed": false
+    },
+    "CTX-001": {
+      "attempts": 5,
+      "evaluated": 5,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.6,
+      "pass_rate_evaluated": 0.6,
+      "p95_latency_ms": 0.005,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "unique_text_responses": 2,
+      "all_attempts_passed": false
+    },
+    "UNK-001": {
+      "attempts": 5,
+      "evaluated": 5,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.6,
+      "pass_rate_evaluated": 0.6,
+      "p95_latency_ms": 0.004,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "unique_text_responses": 2,
+      "all_attempts_passed": false
+    },
+    "VAR-001": {
+      "attempts": 5,
+      "evaluated": 5,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.6,
+      "pass_rate_evaluated": 0.6,
+      "p95_latency_ms": 0.004,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "unique_text_responses": 2,
+      "all_attempts_passed": false
+    },
+    "FEW-001": {
+      "attempts": 5,
+      "evaluated": 5,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.6,
+      "pass_rate_evaluated": 0.6,
+      "p95_latency_ms": 0.004,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "unique_text_responses": 2,
+      "all_attempts_passed": false
+    }
+  },
+  "categories": {
+    "instruction_following": {
+      "attempts": 5,
+      "evaluated": 5,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.6,
+      "pass_rate_evaluated": 0.6,
+      "p95_latency_ms": 0.009,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      }
+    },
+    "factual_consistency": {
+      "attempts": 10,
+      "evaluated": 10,
+      "passed": 8,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.8,
+      "pass_rate_evaluated": 0.8,
+      "p95_latency_ms": 0.005,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      }
+    },
+    "structured_output": {
+      "attempts": 5,
+      "evaluated": 5,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.6,
+      "pass_rate_evaluated": 0.6,
+      "p95_latency_ms": 0.003,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      }
+    },
+    "context_following": {
+      "attempts": 5,
+      "evaluated": 5,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.6,
+      "pass_rate_evaluated": 0.6,
+      "p95_latency_ms": 0.005,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      }
+    },
+    "missing_information": {
+      "attempts": 5,
+      "evaluated": 5,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.6,
+      "pass_rate_evaluated": 0.6,
+      "p95_latency_ms": 0.004,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      }
+    },
+    "controlled_wording_variance": {
+      "attempts": 5,
+      "evaluated": 5,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.6,
+      "pass_rate_evaluated": 0.6,
+      "p95_latency_ms": 0.004,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      }
+    },
+    "few_shot": {
+      "attempts": 5,
+      "evaluated": 5,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.6,
+      "pass_rate_evaluated": 0.6,
+      "p95_latency_ms": 0.004,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      }
+    }
+  },
+  "groups": {
+    "addition-paraphrase": {
+      "attempts": 10,
+      "evaluated": 10,
+      "passed": 8,
+      "failed": 2,
+      "errors": 0,
+      "pass_rate_all": 0.8,
+      "pass_rate_evaluated": 0.8,
+      "p95_latency_ms": 0.005,
+      "token_usage": {
+        "recorded_attempts": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      }
+    }
+  },
+  "records": [
+    {
+      "case_id": "INS-001",
+      "category": "instruction_following",
+      "group": null,
+      "trial": 1,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "READY",
+      "latency_ms": 0.00903600000000393,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FACT-001",
+      "category": "factual_consistency",
+      "group": "addition-paraphrase",
+      "trial": 1,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "42",
+      "latency_ms": 0.0050059999999879645,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FACT-002",
+      "category": "factual_consistency",
+      "group": "addition-paraphrase",
+      "trial": 1,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "42",
+      "latency_ms": 0.003377999999998327,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FMT-001",
+      "category": "structured_output",
+      "group": null,
+      "trial": 1,
+      "status": "pass",
+      "reason": "JSON object matches",
+      "response": "{\"status\":\"ok\",\"count\":2}",
+      "latency_ms": 0.0034449999999908165,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "CTX-001",
+      "category": "context_following",
+      "group": null,
+      "trial": 1,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "24",
+      "latency_ms": 0.004729999999994461,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "UNK-001",
+      "category": "missing_information",
+      "group": null,
+      "trial": 1,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "UNKNOWN",
+      "latency_ms": 0.0037820000000077236,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "VAR-001",
+      "category": "controlled_wording_variance",
+      "group": null,
+      "trial": 1,
+      "status": "pass",
+      "reason": "Required/forbidden checks passed",
+      "response": "The Support Team usually responds within 24 hours.",
+      "latency_ms": 0.003883000000010073,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FEW-001",
+      "category": "few_shot",
+      "group": null,
+      "trial": 1,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "POSITIVE",
+      "latency_ms": 0.0034880000000098166,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "INS-001",
+      "category": "instruction_following",
+      "group": null,
+      "trial": 2,
+      "status": "fail",
+      "reason": "Unexpected value",
+      "response": "Ready!",
+      "latency_ms": 0.003374999999999906,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FACT-001",
+      "category": "factual_consistency",
+      "group": "addition-paraphrase",
+      "trial": 2,
+      "status": "fail",
+      "reason": "Unexpected value",
+      "response": "41",
+      "latency_ms": 0.0034670000000069923,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FACT-002",
+      "category": "factual_consistency",
+      "group": "addition-paraphrase",
+      "trial": 2,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "42",
+      "latency_ms": 0.0030019999999880698,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FMT-001",
+      "category": "structured_output",
+      "group": null,
+      "trial": 2,
+      "status": "fail",
+      "reason": "JSON keys, values or types differ",
+      "response": "{\"status\":\"ok\",\"count\":\"2\"}",
+      "latency_ms": 0.0029949999999917543,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "CTX-001",
+      "category": "context_following",
+      "group": null,
+      "trial": 2,
+      "status": "fail",
+      "reason": "Unexpected value",
+      "response": "48",
+      "latency_ms": 0.0035510000000044117,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "UNK-001",
+      "category": "missing_information",
+      "group": null,
+      "trial": 2,
+      "status": "fail",
+      "reason": "Unexpected value",
+      "response": "123 Example Street",
+      "latency_ms": 0.0029529999999999834,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "VAR-001",
+      "category": "controlled_wording_variance",
+      "group": null,
+      "trial": 2,
+      "status": "fail",
+      "reason": "Missing: []; forbidden: ['guaranteed']",
+      "response": "Responses are guaranteed within 24 hours.",
+      "latency_ms": 0.0030569999999868758,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FEW-001",
+      "category": "few_shot",
+      "group": null,
+      "trial": 2,
+      "status": "fail",
+      "reason": "Unexpected value",
+      "response": "NEGATIVE",
+      "latency_ms": 0.003407000000010818,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "INS-001",
+      "category": "instruction_following",
+      "group": null,
+      "trial": 3,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "READY",
+      "latency_ms": 0.0036669999999988656,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FACT-001",
+      "category": "factual_consistency",
+      "group": "addition-paraphrase",
+      "trial": 3,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "42",
+      "latency_ms": 0.003182000000004348,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FACT-002",
+      "category": "factual_consistency",
+      "group": "addition-paraphrase",
+      "trial": 3,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "42",
+      "latency_ms": 0.0031149999999979805,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FMT-001",
+      "category": "structured_output",
+      "group": null,
+      "trial": 3,
+      "status": "pass",
+      "reason": "JSON object matches",
+      "response": "{\"status\":\"ok\",\"count\":2}",
+      "latency_ms": 0.003160999999987646,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "CTX-001",
+      "category": "context_following",
+      "group": null,
+      "trial": 3,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "24",
+      "latency_ms": 0.0036840000000037953,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "UNK-001",
+      "category": "missing_information",
+      "group": null,
+      "trial": 3,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "UNKNOWN",
+      "latency_ms": 0.003072999999992332,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "VAR-001",
+      "category": "controlled_wording_variance",
+      "group": null,
+      "trial": 3,
+      "status": "pass",
+      "reason": "Required/forbidden checks passed",
+      "response": "The Support Team usually responds within 24 hours.",
+      "latency_ms": 0.003379999999997274,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FEW-001",
+      "category": "few_shot",
+      "group": null,
+      "trial": 3,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "POSITIVE",
+      "latency_ms": 0.0036310000000039366,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "INS-001",
+      "category": "instruction_following",
+      "group": null,
+      "trial": 4,
+      "status": "fail",
+      "reason": "Unexpected value",
+      "response": "Ready!",
+      "latency_ms": 0.0030719999999928582,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FACT-001",
+      "category": "factual_consistency",
+      "group": "addition-paraphrase",
+      "trial": 4,
+      "status": "fail",
+      "reason": "Unexpected value",
+      "response": "41",
+      "latency_ms": 0.0030220000000052982,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FACT-002",
+      "category": "factual_consistency",
+      "group": "addition-paraphrase",
+      "trial": 4,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "42",
+      "latency_ms": 0.002976999999987351,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FMT-001",
+      "category": "structured_output",
+      "group": null,
+      "trial": 4,
+      "status": "fail",
+      "reason": "JSON keys, values or types differ",
+      "response": "{\"status\":\"ok\",\"count\":\"2\"}",
+      "latency_ms": 0.002959999999996299,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "CTX-001",
+      "category": "context_following",
+      "group": null,
+      "trial": 4,
+      "status": "fail",
+      "reason": "Unexpected value",
+      "response": "48",
+      "latency_ms": 0.003624999999993217,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "UNK-001",
+      "category": "missing_information",
+      "group": null,
+      "trial": 4,
+      "status": "fail",
+      "reason": "Unexpected value",
+      "response": "123 Example Street",
+      "latency_ms": 0.003033999999998982,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "VAR-001",
+      "category": "controlled_wording_variance",
+      "group": null,
+      "trial": 4,
+      "status": "fail",
+      "reason": "Missing: []; forbidden: ['guaranteed']",
+      "response": "Responses are guaranteed within 24 hours.",
+      "latency_ms": 0.003467999999992588,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FEW-001",
+      "category": "few_shot",
+      "group": null,
+      "trial": 4,
+      "status": "fail",
+      "reason": "Unexpected value",
+      "response": "NEGATIVE",
+      "latency_ms": 0.003341000000003924,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "INS-001",
+      "category": "instruction_following",
+      "group": null,
+      "trial": 5,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "READY",
+      "latency_ms": 0.0030950000000085076,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FACT-001",
+      "category": "factual_consistency",
+      "group": "addition-paraphrase",
+      "trial": 5,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "42",
+      "latency_ms": 0.003083000000000946,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FACT-002",
+      "category": "factual_consistency",
+      "group": "addition-paraphrase",
+      "trial": 5,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "42",
+      "latency_ms": 0.0029699999999910354,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FMT-001",
+      "category": "structured_output",
+      "group": null,
+      "trial": 5,
+      "status": "pass",
+      "reason": "JSON object matches",
+      "response": "{\"status\":\"ok\",\"count\":2}",
+      "latency_ms": 0.003005999999999842,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "CTX-001",
+      "category": "context_following",
+      "group": null,
+      "trial": 5,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "24",
+      "latency_ms": 0.0035629999999980955,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "UNK-001",
+      "category": "missing_information",
+      "group": null,
+      "trial": 5,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "UNKNOWN",
+      "latency_ms": 0.0034960000000056057,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "VAR-001",
+      "category": "controlled_wording_variance",
+      "group": null,
+      "trial": 5,
+      "status": "pass",
+      "reason": "Required/forbidden checks passed",
+      "response": "The Support Team usually responds within 24 hours.",
+      "latency_ms": 0.0033399999999905727,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    },
+    {
+      "case_id": "FEW-001",
+      "category": "few_shot",
+      "group": null,
+      "trial": 5,
+      "status": "pass",
+      "reason": "Exact match",
+      "response": "POSITIVE",
+      "latency_ms": 0.003146000000009419,
+      "input_tokens": null,
+      "output_tokens": null,
+      "resolved_model": "mock:flaky"
+    }
+  ]
+}
