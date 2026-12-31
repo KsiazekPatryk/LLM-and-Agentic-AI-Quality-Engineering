@@ -1,0 +1,52 @@
+name: Project 03 - Synthetic Data Quality
+on:
+  push:
+    paths:
+      - '03-AI-Synthetic-Test-Data-Factory/**'
+      - '.github/workflows/project03.yml'
+  pull_request:
+    paths:
+      - '03-AI-Synthetic-Test-Data-Factory/**'
+      - '.github/workflows/project03.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-quality:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 03-AI-Synthetic-Test-Data-Factory
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            03-AI-Synthetic-Test-Data-Factory/requirements*.txt
+            02-AI-Tool-Calling-Testing-Framework/requirements.txt
+      - name: Install offline dependencies
+        run: |
+          python -m pip install -r requirements-dev.txt
+          if [ -f ../02-AI-Tool-Calling-Testing-Framework/requirements.txt ]; then
+            python -m pip install -r ../02-AI-Tool-Calling-Testing-Framework/requirements.txt
+          fi
+      - name: Run offline suite
+        run: python -m pytest -m "not live" --cov=synthetic_data --cov-report=term-missing --junitxml=reports/pytest.xml
+      - name: Generate datasets and verify failure gate
+        run: |
+          python -m synthetic_data generate --mode offline --out reports/ci-offline
+          python -m synthetic_data generate --mode mock --out reports/ci-mock
+          set +e
+          python -m synthetic_data generate --mode mock --mock-profile faulty --out reports/ci-faulty
+          status=$?
+          set -e
+          test "$status" -eq 2
+          test ! -f reports/ci-faulty/project02_dataset.json
+          python -m synthetic_data validate --dataset datasets/golden.jsonl --out reports/ci-golden
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: project03-quality-reports
+          path: 03-AI-Synthetic-Test-Data-Factory/reports/

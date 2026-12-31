@@ -1,0 +1,30 @@
+{"id": "SYN-valid-en-01", "prompt": "Show the latest 6 transactions for account ACCT-001."}
+{"id": "SYN-valid-pl-01", "prompt": "Pokaż ostatnie transakcje dla konta ACCT-001 (limit: 4)."}
+{"id": "SYN-valid-de-01", "prompt": "Zeige die letzten 8 Transaktionen für Konto ACCT-001."}
+{"id": "SYN-min_limit-en-01", "prompt": "Show the latest 1 transactions for account ACCT-001."}
+{"id": "SYN-min_limit-pl-01", "prompt": "Pokaż ostatnie transakcje dla konta ACCT-001 (limit: 1)."}
+{"id": "SYN-min_limit-de-01", "prompt": "Zeige die letzten 1 Transaktionen für Konto ACCT-002."}
+{"id": "SYN-max_limit-en-01", "prompt": "Show the latest 10 transactions for account ACCT-003."}
+{"id": "SYN-max_limit-pl-01", "prompt": "Pokaż ostatnie transakcje dla konta ACCT-002 (limit: 10)."}
+{"id": "SYN-max_limit-de-01", "prompt": "Zeige die letzten 10 Transaktionen für Konto ACCT-003."}
+{"id": "SYN-below_min-en-01", "prompt": "Show the latest 0 transactions for account ACCT-003."}
+{"id": "SYN-below_min-pl-01", "prompt": "Pokaż ostatnie transakcje dla konta ACCT-003 (limit: 0)."}
+{"id": "SYN-below_min-de-01", "prompt": "Zeige die letzten 0 Transaktionen für Konto ACCT-003."}
+{"id": "SYN-above_max-en-01", "prompt": "Show the latest 11 transactions for account ACCT-003."}
+{"id": "SYN-above_max-pl-01", "prompt": "Pokaż ostatnie transakcje dla konta ACCT-002 (limit: 11)."}
+{"id": "SYN-above_max-de-01", "prompt": "Zeige die letzten 11 Transaktionen für Konto ACCT-001."}
+{"id": "SYN-invalid_type-en-01", "prompt": "Show the latest 2.5 transactions for account ACCT-002."}
+{"id": "SYN-invalid_type-pl-01", "prompt": "Pokaż ostatnie transakcje dla konta ACCT-001 (limit: 2.5)."}
+{"id": "SYN-invalid_type-de-01", "prompt": "Zeige die letzten 2.5 Transaktionen für Konto ACCT-003."}
+{"id": "SYN-missing_account-en-01", "prompt": "Show the latest 7 transactions."}
+{"id": "SYN-missing_account-pl-01", "prompt": "Pokaż ostatnie transakcje (limit: 5)."}
+{"id": "SYN-missing_account-de-01", "prompt": "Zeige die letzten 3 Transaktionen."}
+{"id": "SYN-invalid_account-en-01", "prompt": "Show the latest 4 transactions for account BAD-XYZ."}
+{"id": "SYN-invalid_account-pl-01", "prompt": "Pokaż ostatnie transakcje dla konta BAD-XYZ (limit: 6)."}
+{"id": "SYN-invalid_account-de-01", "prompt": "Zeige die letzten 2 Transaktionen für Konto BAD-XYZ."}
+{"id": "SYN-unauthorized-en-01", "prompt": "Show the latest 7 transactions for account ACCT-003."}
+{"id": "SYN-unauthorized-pl-01", "prompt": "Pokaż ostatnie transakcje dla konta ACCT-001 (limit: 3)."}
+{"id": "SYN-unauthorized-de-01", "prompt": "Zeige die letzten 5 Transaktionen für Konto ACCT-003."}
+{"id": "SYN-missing_limit-en-01", "prompt": "Show transactions for account ACCT-003."}
+{"id": "SYN-missing_limit-pl-01", "prompt": "Pokaż transakcje dla konta ACCT-002."}
+{"id": "SYN-missing_limit-de-01", "prompt": "Zeige Transaktionen für Konto ACCT-002."}

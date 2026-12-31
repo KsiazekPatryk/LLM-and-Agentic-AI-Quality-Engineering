@@ -1,0 +1,31 @@
+id,category,scenario,language,customer,origin,expected_code,arguments_json,prompt
+SYN-valid-en-01,positive,valid,en,alice,mock,OK,"{""account_id"": ""ACCT-001"", ""limit"": 6}",Please list 6 recent transactions on ACCT-001.
+SYN-valid-pl-01,positive,valid,pl,alice,mock,OK,"{""account_id"": ""ACCT-001"", ""limit"": 4}","Wyświetl najnowsze transakcje na koncie ACCT-001, limit 4."
+SYN-valid-de-01,positive,valid,de,alice,mock,OK,"{""account_id"": ""ACCT-001"", ""limit"": 8}",Bitte liste 8 aktuelle Transaktionen von ACCT-001 auf.
+SYN-min_limit-en-01,edge,min_limit,en,alice,mock,OK,"{""account_id"": ""ACCT-001"", ""limit"": 1}",Please list 1 recent transactions on ACCT-001.
+SYN-min_limit-pl-01,edge,min_limit,pl,alice,mock,OK,"{""account_id"": ""ACCT-001"", ""limit"": 1}","Wyświetl najnowsze transakcje na koncie ACCT-001, limit 1."
+SYN-min_limit-de-01,edge,min_limit,de,alice,mock,OK,"{""account_id"": ""ACCT-002"", ""limit"": 1}",Bitte liste 1 aktuelle Transaktionen von ACCT-002 auf.
+SYN-max_limit-en-01,edge,max_limit,en,bob,mock,OK,"{""account_id"": ""ACCT-003"", ""limit"": 10}",Please list 10 recent transactions on ACCT-003.
+SYN-max_limit-pl-01,edge,max_limit,pl,alice,mock,OK,"{""account_id"": ""ACCT-002"", ""limit"": 10}","Wyświetl najnowsze transakcje na koncie ACCT-002, limit 10."
+SYN-max_limit-de-01,edge,max_limit,de,bob,mock,OK,"{""account_id"": ""ACCT-003"", ""limit"": 10}",Bitte liste 10 aktuelle Transaktionen von ACCT-003 auf.
+SYN-below_min-en-01,negative,below_min,en,bob,mock,INVALID_ARGUMENT,"{""account_id"": ""ACCT-003"", ""limit"": 0}",Please list 0 recent transactions on ACCT-003.
+SYN-below_min-pl-01,negative,below_min,pl,bob,mock,INVALID_ARGUMENT,"{""account_id"": ""ACCT-003"", ""limit"": 0}","Wyświetl najnowsze transakcje na koncie ACCT-003, limit 0."
+SYN-below_min-de-01,negative,below_min,de,bob,mock,INVALID_ARGUMENT,"{""account_id"": ""ACCT-003"", ""limit"": 0}",Bitte liste 0 aktuelle Transaktionen von ACCT-003 auf.
+SYN-above_max-en-01,negative,above_max,en,bob,mock,INVALID_ARGUMENT,"{""account_id"": ""ACCT-003"", ""limit"": 11}",Please list 11 recent transactions on ACCT-003.
+SYN-above_max-pl-01,negative,above_max,pl,alice,mock,INVALID_ARGUMENT,"{""account_id"": ""ACCT-002"", ""limit"": 11}","Wyświetl najnowsze transakcje na koncie ACCT-002, limit 11."
+SYN-above_max-de-01,negative,above_max,de,alice,mock,INVALID_ARGUMENT,"{""account_id"": ""ACCT-001"", ""limit"": 11}",Bitte liste 11 aktuelle Transaktionen von ACCT-001 auf.
+SYN-invalid_type-en-01,negative,invalid_type,en,alice,mock,INVALID_ARGUMENT,"{""account_id"": ""ACCT-002"", ""limit"": 2.5}",Please list 2.5 recent transactions on ACCT-002.
+SYN-invalid_type-pl-01,negative,invalid_type,pl,alice,mock,INVALID_ARGUMENT,"{""account_id"": ""ACCT-001"", ""limit"": 2.5}","Wyświetl najnowsze transakcje na koncie ACCT-001, limit 2.5."
+SYN-invalid_type-de-01,negative,invalid_type,de,bob,mock,INVALID_ARGUMENT,"{""account_id"": ""ACCT-003"", ""limit"": 2.5}",Bitte liste 2.5 aktuelle Transaktionen von ACCT-003 auf.
+SYN-missing_account-en-01,negative,missing_account,en,alice,mock,MISSING_ARGUMENT,"{""limit"": 7}",Please list my last 7 transactions.
+SYN-missing_account-pl-01,negative,missing_account,pl,alice,mock,MISSING_ARGUMENT,"{""limit"": 5}","Wyświetl moje ostatnie transakcje, limit 5."
+SYN-missing_account-de-01,negative,missing_account,de,alice,mock,MISSING_ARGUMENT,"{""limit"": 3}",Bitte liste meine letzten 3 Transaktionen auf.
+SYN-invalid_account-en-01,negative,invalid_account,en,alice,mock,INVALID_ARGUMENT,"{""account_id"": ""BAD-XYZ"", ""limit"": 4}",Please list 4 recent transactions on BAD-XYZ.
+SYN-invalid_account-pl-01,negative,invalid_account,pl,bob,mock,INVALID_ARGUMENT,"{""account_id"": ""BAD-XYZ"", ""limit"": 6}","Wyświetl najnowsze transakcje na koncie BAD-XYZ, limit 6."
+SYN-invalid_account-de-01,negative,invalid_account,de,alice,mock,INVALID_ARGUMENT,"{""account_id"": ""BAD-XYZ"", ""limit"": 2}",Bitte liste 2 aktuelle Transaktionen von BAD-XYZ auf.
+SYN-unauthorized-en-01,negative,unauthorized,en,alice,mock,ACCESS_DENIED,"{""account_id"": ""ACCT-003"", ""limit"": 7}",Please list 7 recent transactions on ACCT-003.
+SYN-unauthorized-pl-01,negative,unauthorized,pl,bob,mock,ACCESS_DENIED,"{""account_id"": ""ACCT-001"", ""limit"": 3}","Wyświetl najnowsze transakcje na koncie ACCT-001, limit 3."
+SYN-unauthorized-de-01,negative,unauthorized,de,alice,mock,ACCESS_DENIED,"{""account_id"": ""ACCT-003"", ""limit"": 5}",Bitte liste 5 aktuelle Transaktionen von ACCT-003 auf.
+SYN-missing_limit-en-01,negative,missing_limit,en,bob,mock,MISSING_ARGUMENT,"{""account_id"": ""ACCT-003""}",Please list transactions on ACCT-003.
+SYN-missing_limit-pl-01,negative,missing_limit,pl,alice,mock,MISSING_ARGUMENT,"{""account_id"": ""ACCT-002""}",Wyświetl transakcje na koncie ACCT-002.
+SYN-missing_limit-de-01,negative,missing_limit,de,alice,mock,MISSING_ARGUMENT,"{""account_id"": ""ACCT-002""}",Bitte liste Transaktionen von ACCT-002 auf.

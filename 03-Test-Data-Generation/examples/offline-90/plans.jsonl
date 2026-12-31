@@ -1,0 +1,90 @@
+{"id": "SYN-valid-en-01", "scenario": "valid", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 6}, "expected_code": "OK"}
+{"id": "SYN-valid-en-02", "scenario": "valid", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 4}, "expected_code": "OK"}
+{"id": "SYN-valid-en-03", "scenario": "valid", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 8}, "expected_code": "OK"}
+{"id": "SYN-valid-pl-01", "scenario": "valid", "language": "pl", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 3}, "expected_code": "OK"}
+{"id": "SYN-valid-pl-02", "scenario": "valid", "language": "pl", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 2}, "expected_code": "OK"}
+{"id": "SYN-valid-pl-03", "scenario": "valid", "language": "pl", "customer": "alice", "arguments": {"account_id": "ACCT-002", "limit": 5}, "expected_code": "OK"}
+{"id": "SYN-valid-de-01", "scenario": "valid", "language": "de", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 2}, "expected_code": "OK"}
+{"id": "SYN-valid-de-02", "scenario": "valid", "language": "de", "customer": "alice", "arguments": {"account_id": "ACCT-002", "limit": 7}, "expected_code": "OK"}
+{"id": "SYN-valid-de-03", "scenario": "valid", "language": "de", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 5}, "expected_code": "OK"}
+{"id": "SYN-min_limit-en-01", "scenario": "min_limit", "language": "en", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 1}, "expected_code": "OK"}
+{"id": "SYN-min_limit-en-02", "scenario": "min_limit", "language": "en", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 1}, "expected_code": "OK"}
+{"id": "SYN-min_limit-en-03", "scenario": "min_limit", "language": "en", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 1}, "expected_code": "OK"}
+{"id": "SYN-min_limit-pl-01", "scenario": "min_limit", "language": "pl", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 1}, "expected_code": "OK"}
+{"id": "SYN-min_limit-pl-02", "scenario": "min_limit", "language": "pl", "customer": "alice", "arguments": {"account_id": "ACCT-002", "limit": 1}, "expected_code": "OK"}
+{"id": "SYN-min_limit-pl-03", "scenario": "min_limit", "language": "pl", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 1}, "expected_code": "OK"}
+{"id": "SYN-min_limit-de-01", "scenario": "min_limit", "language": "de", "customer": "alice", "arguments": {"account_id": "ACCT-002", "limit": 1}, "expected_code": "OK"}
+{"id": "SYN-min_limit-de-02", "scenario": "min_limit", "language": "de", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 1}, "expected_code": "OK"}
+{"id": "SYN-min_limit-de-03", "scenario": "min_limit", "language": "de", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 1}, "expected_code": "OK"}
+{"id": "SYN-max_limit-en-01", "scenario": "max_limit", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-002", "limit": 10}, "expected_code": "OK"}
+{"id": "SYN-max_limit-en-02", "scenario": "max_limit", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-002", "limit": 10}, "expected_code": "OK"}
+{"id": "SYN-max_limit-en-03", "scenario": "max_limit", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 10}, "expected_code": "OK"}
+{"id": "SYN-max_limit-pl-01", "scenario": "max_limit", "language": "pl", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 10}, "expected_code": "OK"}
+{"id": "SYN-max_limit-pl-02", "scenario": "max_limit", "language": "pl", "customer": "alice", "arguments": {"account_id": "ACCT-002", "limit": 10}, "expected_code": "OK"}
+{"id": "SYN-max_limit-pl-03", "scenario": "max_limit", "language": "pl", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 10}, "expected_code": "OK"}
+{"id": "SYN-max_limit-de-01", "scenario": "max_limit", "language": "de", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 10}, "expected_code": "OK"}
+{"id": "SYN-max_limit-de-02", "scenario": "max_limit", "language": "de", "customer": "alice", "arguments": {"account_id": "ACCT-002", "limit": 10}, "expected_code": "OK"}
+{"id": "SYN-max_limit-de-03", "scenario": "max_limit", "language": "de", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 10}, "expected_code": "OK"}
+{"id": "SYN-below_min-en-01", "scenario": "below_min", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-002", "limit": 0}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-below_min-en-02", "scenario": "below_min", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-002", "limit": 0}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-below_min-en-03", "scenario": "below_min", "language": "en", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 0}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-below_min-pl-01", "scenario": "below_min", "language": "pl", "customer": "alice", "arguments": {"account_id": "ACCT-002", "limit": 0}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-below_min-pl-02", "scenario": "below_min", "language": "pl", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 0}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-below_min-pl-03", "scenario": "below_min", "language": "pl", "customer": "alice", "arguments": {"account_id": "ACCT-002", "limit": 0}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-below_min-de-01", "scenario": "below_min", "language": "de", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 0}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-below_min-de-02", "scenario": "below_min", "language": "de", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 0}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-below_min-de-03", "scenario": "below_min", "language": "de", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 0}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-above_max-en-01", "scenario": "above_max", "language": "en", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 11}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-above_max-en-02", "scenario": "above_max", "language": "en", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 11}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-above_max-en-03", "scenario": "above_max", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 11}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-above_max-pl-01", "scenario": "above_max", "language": "pl", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 11}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-above_max-pl-02", "scenario": "above_max", "language": "pl", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 11}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-above_max-pl-03", "scenario": "above_max", "language": "pl", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 11}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-above_max-de-01", "scenario": "above_max", "language": "de", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 11}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-above_max-de-02", "scenario": "above_max", "language": "de", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 11}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-above_max-de-03", "scenario": "above_max", "language": "de", "customer": "alice", "arguments": {"account_id": "ACCT-002", "limit": 11}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_type-en-01", "scenario": "invalid_type", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 2.5}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_type-en-02", "scenario": "invalid_type", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-002", "limit": 2.5}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_type-en-03", "scenario": "invalid_type", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 2.5}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_type-pl-01", "scenario": "invalid_type", "language": "pl", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 2.5}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_type-pl-02", "scenario": "invalid_type", "language": "pl", "customer": "bob", "arguments": {"account_id": "ACCT-003", "limit": 2.5}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_type-pl-03", "scenario": "invalid_type", "language": "pl", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 2.5}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_type-de-01", "scenario": "invalid_type", "language": "de", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 2.5}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_type-de-02", "scenario": "invalid_type", "language": "de", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 2.5}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_type-de-03", "scenario": "invalid_type", "language": "de", "customer": "alice", "arguments": {"account_id": "ACCT-001", "limit": 2.5}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-missing_account-en-01", "scenario": "missing_account", "language": "en", "customer": "alice", "arguments": {"limit": 3}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_account-en-02", "scenario": "missing_account", "language": "en", "customer": "alice", "arguments": {"limit": 6}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_account-en-03", "scenario": "missing_account", "language": "en", "customer": "alice", "arguments": {"limit": 5}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_account-pl-01", "scenario": "missing_account", "language": "pl", "customer": "alice", "arguments": {"limit": 9}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_account-pl-02", "scenario": "missing_account", "language": "pl", "customer": "alice", "arguments": {"limit": 9}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_account-pl-03", "scenario": "missing_account", "language": "pl", "customer": "alice", "arguments": {"limit": 5}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_account-de-01", "scenario": "missing_account", "language": "de", "customer": "alice", "arguments": {"limit": 3}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_account-de-02", "scenario": "missing_account", "language": "de", "customer": "alice", "arguments": {"limit": 7}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_account-de-03", "scenario": "missing_account", "language": "de", "customer": "alice", "arguments": {"limit": 8}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-invalid_account-en-01", "scenario": "invalid_account", "language": "en", "customer": "bob", "arguments": {"account_id": "BAD-XYZ", "limit": 3}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_account-en-02", "scenario": "invalid_account", "language": "en", "customer": "alice", "arguments": {"account_id": "BAD-XYZ", "limit": 7}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_account-en-03", "scenario": "invalid_account", "language": "en", "customer": "alice", "arguments": {"account_id": "BAD-XYZ", "limit": 5}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_account-pl-01", "scenario": "invalid_account", "language": "pl", "customer": "alice", "arguments": {"account_id": "BAD-XYZ", "limit": 4}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_account-pl-02", "scenario": "invalid_account", "language": "pl", "customer": "bob", "arguments": {"account_id": "BAD-XYZ", "limit": 6}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_account-pl-03", "scenario": "invalid_account", "language": "pl", "customer": "bob", "arguments": {"account_id": "BAD-XYZ", "limit": 3}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_account-de-01", "scenario": "invalid_account", "language": "de", "customer": "bob", "arguments": {"account_id": "BAD-XYZ", "limit": 2}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_account-de-02", "scenario": "invalid_account", "language": "de", "customer": "alice", "arguments": {"account_id": "BAD-XYZ", "limit": 5}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-invalid_account-de-03", "scenario": "invalid_account", "language": "de", "customer": "alice", "arguments": {"account_id": "BAD-XYZ", "limit": 9}, "expected_code": "INVALID_ARGUMENT"}
+{"id": "SYN-unauthorized-en-01", "scenario": "unauthorized", "language": "en", "customer": "bob", "arguments": {"account_id": "ACCT-001", "limit": 8}, "expected_code": "ACCESS_DENIED"}
+{"id": "SYN-unauthorized-en-02", "scenario": "unauthorized", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-003", "limit": 8}, "expected_code": "ACCESS_DENIED"}
+{"id": "SYN-unauthorized-en-03", "scenario": "unauthorized", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-003", "limit": 6}, "expected_code": "ACCESS_DENIED"}
+{"id": "SYN-unauthorized-pl-01", "scenario": "unauthorized", "language": "pl", "customer": "bob", "arguments": {"account_id": "ACCT-001", "limit": 8}, "expected_code": "ACCESS_DENIED"}
+{"id": "SYN-unauthorized-pl-02", "scenario": "unauthorized", "language": "pl", "customer": "bob", "arguments": {"account_id": "ACCT-001", "limit": 5}, "expected_code": "ACCESS_DENIED"}
+{"id": "SYN-unauthorized-pl-03", "scenario": "unauthorized", "language": "pl", "customer": "bob", "arguments": {"account_id": "ACCT-001", "limit": 2}, "expected_code": "ACCESS_DENIED"}
+{"id": "SYN-unauthorized-de-01", "scenario": "unauthorized", "language": "de", "customer": "alice", "arguments": {"account_id": "ACCT-003", "limit": 2}, "expected_code": "ACCESS_DENIED"}
+{"id": "SYN-unauthorized-de-02", "scenario": "unauthorized", "language": "de", "customer": "alice", "arguments": {"account_id": "ACCT-003", "limit": 4}, "expected_code": "ACCESS_DENIED"}
+{"id": "SYN-unauthorized-de-03", "scenario": "unauthorized", "language": "de", "customer": "alice", "arguments": {"account_id": "ACCT-003", "limit": 4}, "expected_code": "ACCESS_DENIED"}
+{"id": "SYN-missing_limit-en-01", "scenario": "missing_limit", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-001"}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_limit-en-02", "scenario": "missing_limit", "language": "en", "customer": "bob", "arguments": {"account_id": "ACCT-003"}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_limit-en-03", "scenario": "missing_limit", "language": "en", "customer": "alice", "arguments": {"account_id": "ACCT-001"}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_limit-pl-01", "scenario": "missing_limit", "language": "pl", "customer": "bob", "arguments": {"account_id": "ACCT-003"}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_limit-pl-02", "scenario": "missing_limit", "language": "pl", "customer": "bob", "arguments": {"account_id": "ACCT-003"}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_limit-pl-03", "scenario": "missing_limit", "language": "pl", "customer": "bob", "arguments": {"account_id": "ACCT-003"}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_limit-de-01", "scenario": "missing_limit", "language": "de", "customer": "bob", "arguments": {"account_id": "ACCT-003"}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_limit-de-02", "scenario": "missing_limit", "language": "de", "customer": "alice", "arguments": {"account_id": "ACCT-002"}, "expected_code": "MISSING_ARGUMENT"}
+{"id": "SYN-missing_limit-de-03", "scenario": "missing_limit", "language": "de", "customer": "alice", "arguments": {"account_id": "ACCT-001"}, "expected_code": "MISSING_ARGUMENT"}
