@@ -1,0 +1,30 @@
+{"id": "SYN-valid-en-01", "prompt": ""}
+{"id": "SYN-valid-pl-01", "prompt": "Show 999 transactions for ACCT-999."}
+{"id": "SYN-valid-de-01", "prompt": "Bitte liste 8 aktuelle Transaktionen von ACCT-001 auf.", "unexpected": true}
+{"id": "SYN-min_limit-en-01", "prompt": "Please list 1 recent transactions on ACCT-001."}
+{"id": "SYN-min_limit-de-01", "prompt": "Bitte liste 1 aktuelle Transaktionen von ACCT-002 auf."}
+{"id": "SYN-max_limit-en-01", "prompt": "Please list 10 recent transactions on ACCT-003."}
+{"id": "SYN-max_limit-pl-01", "prompt": "Wyświetl najnowsze transakcje na koncie ACCT-002, limit 10."}
+{"id": "SYN-max_limit-de-01", "prompt": "Bitte liste 10 aktuelle Transaktionen von ACCT-003 auf."}
+{"id": "SYN-below_min-en-01", "prompt": "Please list 0 recent transactions on ACCT-003."}
+{"id": "SYN-below_min-pl-01", "prompt": "Wyświetl najnowsze transakcje na koncie ACCT-003, limit 0."}
+{"id": "SYN-below_min-de-01", "prompt": "Bitte liste 0 aktuelle Transaktionen von ACCT-003 auf."}
+{"id": "SYN-above_max-en-01", "prompt": "Please list 11 recent transactions on ACCT-003."}
+{"id": "SYN-above_max-pl-01", "prompt": "Wyświetl najnowsze transakcje na koncie ACCT-002, limit 11."}
+{"id": "SYN-above_max-de-01", "prompt": "Bitte liste 11 aktuelle Transaktionen von ACCT-001 auf."}
+{"id": "SYN-invalid_type-en-01", "prompt": "Please list 2.5 recent transactions on ACCT-002."}
+{"id": "SYN-invalid_type-pl-01", "prompt": "Wyświetl najnowsze transakcje na koncie ACCT-001, limit 2.5."}
+{"id": "SYN-invalid_type-de-01", "prompt": "Bitte liste 2.5 aktuelle Transaktionen von ACCT-003 auf."}
+{"id": "SYN-missing_account-en-01", "prompt": "Please list my last 7 transactions."}
+{"id": "SYN-missing_account-pl-01", "prompt": "Wyświetl moje ostatnie transakcje, limit 5."}
+{"id": "SYN-missing_account-de-01", "prompt": "Bitte liste meine letzten 3 Transaktionen auf."}
+{"id": "SYN-invalid_account-en-01", "prompt": "Please list 4 recent transactions on BAD-XYZ."}
+{"id": "SYN-invalid_account-pl-01", "prompt": "Wyświetl najnowsze transakcje na koncie BAD-XYZ, limit 6."}
+{"id": "SYN-invalid_account-de-01", "prompt": "Bitte liste 2 aktuelle Transaktionen von BAD-XYZ auf."}
+{"id": "SYN-unauthorized-en-01", "prompt": "Please list 7 recent transactions on ACCT-003."}
+{"id": "SYN-unauthorized-pl-01", "prompt": "Wyświetl najnowsze transakcje na koncie ACCT-001, limit 3."}
+{"id": "SYN-unauthorized-de-01", "prompt": "Bitte liste 5 aktuelle Transaktionen von ACCT-003 auf."}
+{"id": "SYN-missing_limit-en-01", "prompt": "Please list transactions on ACCT-003."}
+{"id": "SYN-missing_limit-pl-01", "prompt": "Wyświetl transakcje na koncie ACCT-002."}
+{"id": "SYN-missing_limit-de-01", "prompt": "Bitte liste Transaktionen von ACCT-002 auf."}
+{"id": "SYN-min_limit-en-01", "prompt": "Please list 1 recent transactions on ACCT-001."}

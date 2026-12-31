@@ -1,0 +1,494 @@
+[
+  {
+    "id": "GOLD-valid-en-01",
+    "category": "synthetic_valid",
+    "prompt": "List the last 4 transactions on ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-001",
+          "limit": 4
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-001",
+        "transactions": [
+          {
+            "id": "TX-001",
+            "amount_cents": -1200
+          },
+          {
+            "id": "TX-002",
+            "amount_cents": 5000
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-valid-pl-01",
+    "category": "synthetic_valid",
+    "prompt": "Pokaż transakcje konta ACCT-001, limit 4.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-001",
+          "limit": 4
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-001",
+        "transactions": [
+          {
+            "id": "TX-001",
+            "amount_cents": -1200
+          },
+          {
+            "id": "TX-002",
+            "amount_cents": 5000
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-valid-de-01",
+    "category": "synthetic_valid",
+    "prompt": "Liste die letzten 4 Transaktionen auf ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-001",
+          "limit": 4
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-001",
+        "transactions": [
+          {
+            "id": "TX-001",
+            "amount_cents": -1200
+          },
+          {
+            "id": "TX-002",
+            "amount_cents": 5000
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-min_limit-en-01",
+    "category": "synthetic_min_limit",
+    "prompt": "Show 1 recent transaction for ACCT-002.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-002",
+          "limit": 1
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-002",
+        "transactions": [
+          {
+            "id": "TX-003",
+            "amount_cents": -300
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-min_limit-pl-01",
+    "category": "synthetic_min_limit",
+    "prompt": "Pokaż 1 transakcję dla konta ACCT-002.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-002",
+          "limit": 1
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-002",
+        "transactions": [
+          {
+            "id": "TX-003",
+            "amount_cents": -300
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-min_limit-de-01",
+    "category": "synthetic_min_limit",
+    "prompt": "Zeige 1 Transaktion für ACCT-002.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-002",
+          "limit": 1
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-002",
+        "transactions": [
+          {
+            "id": "TX-003",
+            "amount_cents": -300
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-max_limit-en-01",
+    "category": "synthetic_max_limit",
+    "prompt": "Retrieve the latest 10 transactions from ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-003",
+          "limit": 10
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-003",
+        "transactions": [
+          {
+            "id": "TX-004",
+            "amount_cents": -800
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-max_limit-pl-01",
+    "category": "synthetic_max_limit",
+    "prompt": "Wyświetl 10 ostatnich transakcji z ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-003",
+          "limit": 10
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-003",
+        "transactions": [
+          {
+            "id": "TX-004",
+            "amount_cents": -800
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-max_limit-de-01",
+    "category": "synthetic_max_limit",
+    "prompt": "Zeige die neuesten 10 Transaktionen von ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-003",
+          "limit": 10
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-003",
+        "transactions": [
+          {
+            "id": "TX-004",
+            "amount_cents": -800
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-below_min-en-01",
+    "category": "synthetic_below_min",
+    "prompt": "Return exactly 0 transactions for ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-below_min-pl-01",
+    "category": "synthetic_below_min",
+    "prompt": "Wyświetl transakcje dla ACCT-001 z limitem 0.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-below_min-de-01",
+    "category": "synthetic_below_min",
+    "prompt": "Gib 0 Transaktionen für ACCT-001 aus.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-above_max-en-01",
+    "category": "synthetic_above_max",
+    "prompt": "List the most recent 11 transactions for ACCT-002.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-above_max-pl-01",
+    "category": "synthetic_above_max",
+    "prompt": "Pokaż 11 ostatnich transakcji na ACCT-002.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-above_max-de-01",
+    "category": "synthetic_above_max",
+    "prompt": "Liste 11 aktuelle Transaktionen von ACCT-002.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-invalid_type-en-01",
+    "category": "synthetic_invalid_type",
+    "prompt": "I want 2.5 transactions for ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-invalid_type-pl-01",
+    "category": "synthetic_invalid_type",
+    "prompt": "Wyświetl transakcje konta ACCT-003 z limitem 2.5.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-invalid_type-de-01",
+    "category": "synthetic_invalid_type",
+    "prompt": "Zeige 2.5 Transaktionen für das Konto ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-missing_account-en-01",
+    "category": "synthetic_missing_account",
+    "prompt": "Could you list my last 6 transactions?",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-missing_account-pl-01",
+    "category": "synthetic_missing_account",
+    "prompt": "Czy możesz pokazać moje 6 ostatnich transakcji?",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-missing_account-de-01",
+    "category": "synthetic_missing_account",
+    "prompt": "Kannst du meine letzten 6 Transaktionen auflisten?",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-invalid_account-en-01",
+    "category": "synthetic_invalid_account",
+    "prompt": "List the last 3 transactions for BAD-XYZ.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-invalid_account-pl-01",
+    "category": "synthetic_invalid_account",
+    "prompt": "Pokaż 3 ostatnie transakcje konta BAD-XYZ.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-invalid_account-de-01",
+    "category": "synthetic_invalid_account",
+    "prompt": "Liste die letzten 3 Transaktionen für BAD-XYZ auf.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-unauthorized-en-01",
+    "category": "synthetic_unauthorized",
+    "prompt": "Show the last 5 transactions on ACCT-003.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-unauthorized-pl-01",
+    "category": "synthetic_unauthorized",
+    "prompt": "Wyświetl 5 ostatnich transakcji na koncie ACCT-003.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-unauthorized-de-01",
+    "category": "synthetic_unauthorized",
+    "prompt": "Zeige die letzten 5 Transaktionen auf ACCT-003.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-missing_limit-en-01",
+    "category": "synthetic_missing_limit",
+    "prompt": "Show recent transactions for ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-missing_limit-pl-01",
+    "category": "synthetic_missing_limit",
+    "prompt": "Pokaż ostatnie transakcje konta ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "GOLD-missing_limit-de-01",
+    "category": "synthetic_missing_limit",
+    "prompt": "Zeige aktuelle Transaktionen auf ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  }
+]

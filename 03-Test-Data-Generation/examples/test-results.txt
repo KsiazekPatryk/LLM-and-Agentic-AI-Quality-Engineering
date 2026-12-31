@@ -1,0 +1,31 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: 03-AI-Synthetic-Test-Data-Factory
+configfile: pyproject.toml
+testpaths: tests
+collected 70 items / 1 deselected / 69 selected
+
+tests/test_exports.py ...                                                [  4%]
+tests/test_pipeline.py .................                                 [ 28%]
+tests/test_providers.py ........                                         [ 40%]
+tests/test_scenarios.py ...........................                      [ 79%]
+tests/test_validation.py ..............                                  [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                           Stmts   Miss  Cover   Missing
+------------------------------------------------------------
+synthetic_data/__init__.py         1      0   100%
+synthetic_data/__main__.py        55      4    93%   41, 47, 61, 68
+synthetic_data/exports.py         15      0   100%
+synthetic_data/metrics.py         34      0   100%
+synthetic_data/models.py          24      0   100%
+synthetic_data/pipeline.py        78      1    99%   109
+synthetic_data/providers.py       72      7    90%   39, 60, 64-68
+synthetic_data/scenarios.py       42      0   100%
+synthetic_data/templates.py        8      0   100%
+synthetic_data/validation.py     124      4    97%   67, 70, 84, 132
+------------------------------------------------------------
+TOTAL                            453     16    96%
+====================== 69 passed, 1 deselected in 17.79s =======================

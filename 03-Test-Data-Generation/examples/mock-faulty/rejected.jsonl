@@ -1,0 +1,6 @@
+{"id": "SYN-valid-en-01", "issues": ["schema_invalid"], "raw": {"id": "SYN-valid-en-01", "prompt": ""}}
+{"id": "SYN-valid-pl-01", "issues": ["language_intent_proxy_mismatch", "account_fidelity", "limit_fidelity"], "raw": {"id": "SYN-valid-pl-01", "prompt": "Show 999 transactions for ACCT-999."}}
+{"id": "SYN-valid-de-01", "issues": ["schema_invalid"], "raw": {"id": "SYN-valid-de-01", "prompt": "Bitte liste 8 aktuelle Transaktionen von ACCT-001 auf.", "unexpected": true}}
+{"id": "SYN-min_limit-en-01", "issues": ["duplicate_id"], "raw": {"id": "SYN-min_limit-en-01", "prompt": "Please list 1 recent transactions on ACCT-001."}}
+{"id": "SYN-min_limit-en-01", "issues": ["duplicate_id"], "raw": {"id": "SYN-min_limit-en-01", "prompt": "Please list 1 recent transactions on ACCT-001."}}
+{"id": "SYN-min_limit-pl-01", "issues": ["missing_candidate"], "raw": null}

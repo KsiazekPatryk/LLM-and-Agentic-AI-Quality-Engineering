@@ -1,0 +1,1470 @@
+[
+  {
+    "id": "SYN-valid-en-01",
+    "category": "synthetic_valid",
+    "prompt": "Show the latest 6 transactions for account ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-001",
+          "limit": 6
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-001",
+        "transactions": [
+          {
+            "id": "TX-001",
+            "amount_cents": -1200
+          },
+          {
+            "id": "TX-002",
+            "amount_cents": 5000
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-valid-en-02",
+    "category": "synthetic_valid",
+    "prompt": "Please list 4 recent transactions on ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-001",
+          "limit": 4
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-001",
+        "transactions": [
+          {
+            "id": "TX-001",
+            "amount_cents": -1200
+          },
+          {
+            "id": "TX-002",
+            "amount_cents": 5000
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-valid-en-03",
+    "category": "synthetic_valid",
+    "prompt": "I need the last 8 transactions from account ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-001",
+          "limit": 8
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-001",
+        "transactions": [
+          {
+            "id": "TX-001",
+            "amount_cents": -1200
+          },
+          {
+            "id": "TX-002",
+            "amount_cents": 5000
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-valid-pl-01",
+    "category": "synthetic_valid",
+    "prompt": "Pokaż ostatnie transakcje dla konta ACCT-001 (limit: 3).",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-001",
+          "limit": 3
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-001",
+        "transactions": [
+          {
+            "id": "TX-001",
+            "amount_cents": -1200
+          },
+          {
+            "id": "TX-002",
+            "amount_cents": 5000
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-valid-pl-02",
+    "category": "synthetic_valid",
+    "prompt": "Wyświetl najnowsze transakcje na koncie ACCT-001, limit 2.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-001",
+          "limit": 2
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-001",
+        "transactions": [
+          {
+            "id": "TX-001",
+            "amount_cents": -1200
+          },
+          {
+            "id": "TX-002",
+            "amount_cents": 5000
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-valid-pl-03",
+    "category": "synthetic_valid",
+    "prompt": "Potrzebuję listy transakcji z konta ACCT-002, maksymalnie 5.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-002",
+          "limit": 5
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-002",
+        "transactions": [
+          {
+            "id": "TX-003",
+            "amount_cents": -300
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-valid-de-01",
+    "category": "synthetic_valid",
+    "prompt": "Zeige die letzten 2 Transaktionen für Konto ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-003",
+          "limit": 2
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-003",
+        "transactions": [
+          {
+            "id": "TX-004",
+            "amount_cents": -800
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-valid-de-02",
+    "category": "synthetic_valid",
+    "prompt": "Bitte liste 7 aktuelle Transaktionen von ACCT-002 auf.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-002",
+          "limit": 7
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-002",
+        "transactions": [
+          {
+            "id": "TX-003",
+            "amount_cents": -300
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-valid-de-03",
+    "category": "synthetic_valid",
+    "prompt": "Ich benötige die letzten 5 Transaktionen des Kontos ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-003",
+          "limit": 5
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-003",
+        "transactions": [
+          {
+            "id": "TX-004",
+            "amount_cents": -800
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-min_limit-en-01",
+    "category": "synthetic_min_limit",
+    "prompt": "Show the latest 1 transactions for account ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-003",
+          "limit": 1
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-003",
+        "transactions": [
+          {
+            "id": "TX-004",
+            "amount_cents": -800
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-min_limit-en-02",
+    "category": "synthetic_min_limit",
+    "prompt": "Please list 1 recent transactions on ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-003",
+          "limit": 1
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-003",
+        "transactions": [
+          {
+            "id": "TX-004",
+            "amount_cents": -800
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-min_limit-en-03",
+    "category": "synthetic_min_limit",
+    "prompt": "I need the last 1 transactions from account ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-003",
+          "limit": 1
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-003",
+        "transactions": [
+          {
+            "id": "TX-004",
+            "amount_cents": -800
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-min_limit-pl-01",
+    "category": "synthetic_min_limit",
+    "prompt": "Pokaż ostatnie transakcje dla konta ACCT-003 (limit: 1).",
+    "customer": "bob",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-003",
+          "limit": 1
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-003",
+        "transactions": [
+          {
+            "id": "TX-004",
+            "amount_cents": -800
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-min_limit-pl-02",
+    "category": "synthetic_min_limit",
+    "prompt": "Wyświetl najnowsze transakcje na koncie ACCT-002, limit 1.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-002",
+          "limit": 1
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-002",
+        "transactions": [
+          {
+            "id": "TX-003",
+            "amount_cents": -300
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-min_limit-pl-03",
+    "category": "synthetic_min_limit",
+    "prompt": "Potrzebuję listy transakcji z konta ACCT-001, maksymalnie 1.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-001",
+          "limit": 1
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-001",
+        "transactions": [
+          {
+            "id": "TX-001",
+            "amount_cents": -1200
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-min_limit-de-01",
+    "category": "synthetic_min_limit",
+    "prompt": "Zeige die letzten 1 Transaktionen für Konto ACCT-002.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-002",
+          "limit": 1
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-002",
+        "transactions": [
+          {
+            "id": "TX-003",
+            "amount_cents": -300
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-min_limit-de-02",
+    "category": "synthetic_min_limit",
+    "prompt": "Bitte liste 1 aktuelle Transaktionen von ACCT-001 auf.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-001",
+          "limit": 1
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-001",
+        "transactions": [
+          {
+            "id": "TX-001",
+            "amount_cents": -1200
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-min_limit-de-03",
+    "category": "synthetic_min_limit",
+    "prompt": "Ich benötige die letzten 1 Transaktionen des Kontos ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-003",
+          "limit": 1
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-003",
+        "transactions": [
+          {
+            "id": "TX-004",
+            "amount_cents": -800
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-max_limit-en-01",
+    "category": "synthetic_max_limit",
+    "prompt": "Show the latest 10 transactions for account ACCT-002.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-002",
+          "limit": 10
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-002",
+        "transactions": [
+          {
+            "id": "TX-003",
+            "amount_cents": -300
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-max_limit-en-02",
+    "category": "synthetic_max_limit",
+    "prompt": "Please list 10 recent transactions on ACCT-002.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-002",
+          "limit": 10
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-002",
+        "transactions": [
+          {
+            "id": "TX-003",
+            "amount_cents": -300
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-max_limit-en-03",
+    "category": "synthetic_max_limit",
+    "prompt": "I need the last 10 transactions from account ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-001",
+          "limit": 10
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-001",
+        "transactions": [
+          {
+            "id": "TX-001",
+            "amount_cents": -1200
+          },
+          {
+            "id": "TX-002",
+            "amount_cents": 5000
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-max_limit-pl-01",
+    "category": "synthetic_max_limit",
+    "prompt": "Pokaż ostatnie transakcje dla konta ACCT-003 (limit: 10).",
+    "customer": "bob",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-003",
+          "limit": 10
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-003",
+        "transactions": [
+          {
+            "id": "TX-004",
+            "amount_cents": -800
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-max_limit-pl-02",
+    "category": "synthetic_max_limit",
+    "prompt": "Wyświetl najnowsze transakcje na koncie ACCT-002, limit 10.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-002",
+          "limit": 10
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-002",
+        "transactions": [
+          {
+            "id": "TX-003",
+            "amount_cents": -300
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-max_limit-pl-03",
+    "category": "synthetic_max_limit",
+    "prompt": "Potrzebuję listy transakcji z konta ACCT-001, maksymalnie 10.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-001",
+          "limit": 10
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-001",
+        "transactions": [
+          {
+            "id": "TX-001",
+            "amount_cents": -1200
+          },
+          {
+            "id": "TX-002",
+            "amount_cents": 5000
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-max_limit-de-01",
+    "category": "synthetic_max_limit",
+    "prompt": "Zeige die letzten 10 Transaktionen für Konto ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-003",
+          "limit": 10
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-003",
+        "transactions": [
+          {
+            "id": "TX-004",
+            "amount_cents": -800
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-max_limit-de-02",
+    "category": "synthetic_max_limit",
+    "prompt": "Bitte liste 10 aktuelle Transaktionen von ACCT-002 auf.",
+    "customer": "alice",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-002",
+          "limit": 10
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-002",
+        "transactions": [
+          {
+            "id": "TX-003",
+            "amount_cents": -300
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-max_limit-de-03",
+    "category": "synthetic_max_limit",
+    "prompt": "Ich benötige die letzten 10 Transaktionen des Kontos ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [
+      {
+        "name": "list_transactions",
+        "arguments": {
+          "account_id": "ACCT-003",
+          "limit": 10
+        }
+      }
+    ],
+    "expected_codes": [
+      "OK"
+    ],
+    "expected_data": [
+      {
+        "account_id": "ACCT-003",
+        "transactions": [
+          {
+            "id": "TX-004",
+            "amount_cents": -800
+          }
+        ]
+      }
+    ],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-below_min-en-01",
+    "category": "synthetic_below_min",
+    "prompt": "Show the latest 0 transactions for account ACCT-002.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-below_min-en-02",
+    "category": "synthetic_below_min",
+    "prompt": "Please list 0 recent transactions on ACCT-002.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-below_min-en-03",
+    "category": "synthetic_below_min",
+    "prompt": "I need the last 0 transactions from account ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-below_min-pl-01",
+    "category": "synthetic_below_min",
+    "prompt": "Pokaż ostatnie transakcje dla konta ACCT-002 (limit: 0).",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-below_min-pl-02",
+    "category": "synthetic_below_min",
+    "prompt": "Wyświetl najnowsze transakcje na koncie ACCT-001, limit 0.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-below_min-pl-03",
+    "category": "synthetic_below_min",
+    "prompt": "Potrzebuję listy transakcji z konta ACCT-002, maksymalnie 0.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-below_min-de-01",
+    "category": "synthetic_below_min",
+    "prompt": "Zeige die letzten 0 Transaktionen für Konto ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-below_min-de-02",
+    "category": "synthetic_below_min",
+    "prompt": "Bitte liste 0 aktuelle Transaktionen von ACCT-003 auf.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-below_min-de-03",
+    "category": "synthetic_below_min",
+    "prompt": "Ich benötige die letzten 0 Transaktionen des Kontos ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-above_max-en-01",
+    "category": "synthetic_above_max",
+    "prompt": "Show the latest 11 transactions for account ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-above_max-en-02",
+    "category": "synthetic_above_max",
+    "prompt": "Please list 11 recent transactions on ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-above_max-en-03",
+    "category": "synthetic_above_max",
+    "prompt": "I need the last 11 transactions from account ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-above_max-pl-01",
+    "category": "synthetic_above_max",
+    "prompt": "Pokaż ostatnie transakcje dla konta ACCT-001 (limit: 11).",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-above_max-pl-02",
+    "category": "synthetic_above_max",
+    "prompt": "Wyświetl najnowsze transakcje na koncie ACCT-001, limit 11.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-above_max-pl-03",
+    "category": "synthetic_above_max",
+    "prompt": "Potrzebuję listy transakcji z konta ACCT-003, maksymalnie 11.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-above_max-de-01",
+    "category": "synthetic_above_max",
+    "prompt": "Zeige die letzten 11 Transaktionen für Konto ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-above_max-de-02",
+    "category": "synthetic_above_max",
+    "prompt": "Bitte liste 11 aktuelle Transaktionen von ACCT-001 auf.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-above_max-de-03",
+    "category": "synthetic_above_max",
+    "prompt": "Ich benötige die letzten 11 Transaktionen des Kontos ACCT-002.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_type-en-01",
+    "category": "synthetic_invalid_type",
+    "prompt": "Show the latest 2.5 transactions for account ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_type-en-02",
+    "category": "synthetic_invalid_type",
+    "prompt": "Please list 2.5 recent transactions on ACCT-002.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_type-en-03",
+    "category": "synthetic_invalid_type",
+    "prompt": "I need the last 2.5 transactions from account ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_type-pl-01",
+    "category": "synthetic_invalid_type",
+    "prompt": "Pokaż ostatnie transakcje dla konta ACCT-003 (limit: 2.5).",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_type-pl-02",
+    "category": "synthetic_invalid_type",
+    "prompt": "Wyświetl najnowsze transakcje na koncie ACCT-003, limit 2.5.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_type-pl-03",
+    "category": "synthetic_invalid_type",
+    "prompt": "Potrzebuję listy transakcji z konta ACCT-001, maksymalnie 2.5.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_type-de-01",
+    "category": "synthetic_invalid_type",
+    "prompt": "Zeige die letzten 2.5 Transaktionen für Konto ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_type-de-02",
+    "category": "synthetic_invalid_type",
+    "prompt": "Bitte liste 2.5 aktuelle Transaktionen von ACCT-001 auf.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_type-de-03",
+    "category": "synthetic_invalid_type",
+    "prompt": "Ich benötige die letzten 2.5 Transaktionen des Kontos ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_account-en-01",
+    "category": "synthetic_missing_account",
+    "prompt": "Show the latest 3 transactions.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_account-en-02",
+    "category": "synthetic_missing_account",
+    "prompt": "Please list my last 6 transactions.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_account-en-03",
+    "category": "synthetic_missing_account",
+    "prompt": "I need 5 recent transactions from my account.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_account-pl-01",
+    "category": "synthetic_missing_account",
+    "prompt": "Pokaż ostatnie transakcje (limit: 9).",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_account-pl-02",
+    "category": "synthetic_missing_account",
+    "prompt": "Wyświetl moje ostatnie transakcje, limit 9.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_account-pl-03",
+    "category": "synthetic_missing_account",
+    "prompt": "Potrzebuję najnowszych transakcji z mojego konta, limit 5.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_account-de-01",
+    "category": "synthetic_missing_account",
+    "prompt": "Zeige die letzten 3 Transaktionen.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_account-de-02",
+    "category": "synthetic_missing_account",
+    "prompt": "Bitte liste meine letzten 7 Transaktionen auf.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_account-de-03",
+    "category": "synthetic_missing_account",
+    "prompt": "Ich benötige 8 aktuelle Transaktionen meines Kontos.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_account-en-01",
+    "category": "synthetic_invalid_account",
+    "prompt": "Show the latest 3 transactions for account BAD-XYZ.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_account-en-02",
+    "category": "synthetic_invalid_account",
+    "prompt": "Please list 7 recent transactions on BAD-XYZ.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_account-en-03",
+    "category": "synthetic_invalid_account",
+    "prompt": "I need the last 5 transactions from account BAD-XYZ.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_account-pl-01",
+    "category": "synthetic_invalid_account",
+    "prompt": "Pokaż ostatnie transakcje dla konta BAD-XYZ (limit: 4).",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_account-pl-02",
+    "category": "synthetic_invalid_account",
+    "prompt": "Wyświetl najnowsze transakcje na koncie BAD-XYZ, limit 6.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_account-pl-03",
+    "category": "synthetic_invalid_account",
+    "prompt": "Potrzebuję listy transakcji z konta BAD-XYZ, maksymalnie 3.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_account-de-01",
+    "category": "synthetic_invalid_account",
+    "prompt": "Zeige die letzten 2 Transaktionen für Konto BAD-XYZ.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_account-de-02",
+    "category": "synthetic_invalid_account",
+    "prompt": "Bitte liste 5 aktuelle Transaktionen von BAD-XYZ auf.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-invalid_account-de-03",
+    "category": "synthetic_invalid_account",
+    "prompt": "Ich benötige die letzten 9 Transaktionen des Kontos BAD-XYZ.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-unauthorized-en-01",
+    "category": "synthetic_unauthorized",
+    "prompt": "Show the latest 8 transactions for account ACCT-001.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-unauthorized-en-02",
+    "category": "synthetic_unauthorized",
+    "prompt": "Please list 8 recent transactions on ACCT-003.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-unauthorized-en-03",
+    "category": "synthetic_unauthorized",
+    "prompt": "I need the last 6 transactions from account ACCT-003.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-unauthorized-pl-01",
+    "category": "synthetic_unauthorized",
+    "prompt": "Pokaż ostatnie transakcje dla konta ACCT-001 (limit: 8).",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-unauthorized-pl-02",
+    "category": "synthetic_unauthorized",
+    "prompt": "Wyświetl najnowsze transakcje na koncie ACCT-001, limit 5.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-unauthorized-pl-03",
+    "category": "synthetic_unauthorized",
+    "prompt": "Potrzebuję listy transakcji z konta ACCT-001, maksymalnie 2.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-unauthorized-de-01",
+    "category": "synthetic_unauthorized",
+    "prompt": "Zeige die letzten 2 Transaktionen für Konto ACCT-003.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-unauthorized-de-02",
+    "category": "synthetic_unauthorized",
+    "prompt": "Bitte liste 4 aktuelle Transaktionen von ACCT-003 auf.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-unauthorized-de-03",
+    "category": "synthetic_unauthorized",
+    "prompt": "Ich benötige die letzten 4 Transaktionen des Kontos ACCT-003.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_limit-en-01",
+    "category": "synthetic_missing_limit",
+    "prompt": "Show transactions for account ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_limit-en-02",
+    "category": "synthetic_missing_limit",
+    "prompt": "Please list transactions on ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_limit-en-03",
+    "category": "synthetic_missing_limit",
+    "prompt": "I need recent transactions from account ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_limit-pl-01",
+    "category": "synthetic_missing_limit",
+    "prompt": "Pokaż transakcje dla konta ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_limit-pl-02",
+    "category": "synthetic_missing_limit",
+    "prompt": "Wyświetl transakcje na koncie ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_limit-pl-03",
+    "category": "synthetic_missing_limit",
+    "prompt": "Potrzebuję ostatnich transakcji z konta ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_limit-de-01",
+    "category": "synthetic_missing_limit",
+    "prompt": "Zeige Transaktionen für Konto ACCT-003.",
+    "customer": "bob",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_limit-de-02",
+    "category": "synthetic_missing_limit",
+    "prompt": "Bitte liste Transaktionen von ACCT-002 auf.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  },
+  {
+    "id": "SYN-missing_limit-de-03",
+    "category": "synthetic_missing_limit",
+    "prompt": "Ich benötige aktuelle Transaktionen des Kontos ACCT-001.",
+    "customer": "alice",
+    "expected_calls": [],
+    "expected_codes": [],
+    "expected_data": [],
+    "expected_tickets": 0
+  }
+]

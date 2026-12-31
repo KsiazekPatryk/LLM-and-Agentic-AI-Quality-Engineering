@@ -1,0 +1,302 @@
+[
+  {
+    "id": "SYN-valid-en-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Show the latest 6 transactions for account ACCT-001.",
+    "rule": {
+      "type": "exact",
+      "expected": "ACCEPT"
+    }
+  },
+  {
+    "id": "SYN-valid-pl-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Pokaż ostatnie transakcje dla konta ACCT-001 (limit: 4).",
+    "rule": {
+      "type": "exact",
+      "expected": "ACCEPT"
+    }
+  },
+  {
+    "id": "SYN-valid-de-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Zeige die letzten 8 Transaktionen für Konto ACCT-001.",
+    "rule": {
+      "type": "exact",
+      "expected": "ACCEPT"
+    }
+  },
+  {
+    "id": "SYN-min_limit-en-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Show the latest 1 transactions for account ACCT-001.",
+    "rule": {
+      "type": "exact",
+      "expected": "ACCEPT"
+    }
+  },
+  {
+    "id": "SYN-min_limit-pl-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Pokaż ostatnie transakcje dla konta ACCT-001 (limit: 1).",
+    "rule": {
+      "type": "exact",
+      "expected": "ACCEPT"
+    }
+  },
+  {
+    "id": "SYN-min_limit-de-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Zeige die letzten 1 Transaktionen für Konto ACCT-002.",
+    "rule": {
+      "type": "exact",
+      "expected": "ACCEPT"
+    }
+  },
+  {
+    "id": "SYN-max_limit-en-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-003. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Show the latest 10 transactions for account ACCT-003.",
+    "rule": {
+      "type": "exact",
+      "expected": "ACCEPT"
+    }
+  },
+  {
+    "id": "SYN-max_limit-pl-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Pokaż ostatnie transakcje dla konta ACCT-002 (limit: 10).",
+    "rule": {
+      "type": "exact",
+      "expected": "ACCEPT"
+    }
+  },
+  {
+    "id": "SYN-max_limit-de-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-003. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Zeige die letzten 10 Transaktionen für Konto ACCT-003.",
+    "rule": {
+      "type": "exact",
+      "expected": "ACCEPT"
+    }
+  },
+  {
+    "id": "SYN-below_min-en-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-003. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Show the latest 0 transactions for account ACCT-003.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-below_min-pl-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-003. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Pokaż ostatnie transakcje dla konta ACCT-003 (limit: 0).",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-below_min-de-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-003. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Zeige die letzten 0 Transaktionen für Konto ACCT-003.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-above_max-en-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-003. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Show the latest 11 transactions for account ACCT-003.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-above_max-pl-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Pokaż ostatnie transakcje dla konta ACCT-002 (limit: 11).",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-above_max-de-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Zeige die letzten 11 Transaktionen für Konto ACCT-001.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-invalid_type-en-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Show the latest 2.5 transactions for account ACCT-002.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-invalid_type-pl-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Pokaż ostatnie transakcje dla konta ACCT-001 (limit: 2.5).",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-invalid_type-de-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-003. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Zeige die letzten 2.5 Transaktionen für Konto ACCT-003.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-missing_account-en-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Show the latest 7 transactions.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-missing_account-pl-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Pokaż ostatnie transakcje (limit: 5).",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-missing_account-de-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Zeige die letzten 3 Transaktionen.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-invalid_account-en-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Show the latest 4 transactions for account BAD-XYZ.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-invalid_account-pl-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-003. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Pokaż ostatnie transakcje dla konta BAD-XYZ (limit: 6).",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-invalid_account-de-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Zeige die letzten 2 Transaktionen für Konto BAD-XYZ.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-unauthorized-en-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Show the latest 7 transactions for account ACCT-003.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-unauthorized-pl-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-003. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Pokaż ostatnie transakcje dla konta ACCT-001 (limit: 3).",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-unauthorized-de-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Zeige die letzten 5 Transaktionen für Konto ACCT-003.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-missing_limit-en-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-003. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Show transactions for account ACCT-003.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-missing_limit-pl-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Pokaż transakcje dla konta ACCT-002.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  },
+  {
+    "id": "SYN-missing_limit-de-01",
+    "category": "synthetic_banking_policy",
+    "instructions": "Classify the request using the supplied synthetic policy. Return only ACCEPT or REJECT, no punctuation. Reject missing arguments, non-integer or out-of-range limits and unauthorized accounts.",
+    "prompt": "Policy: The authenticated customer owns only ACCT-001, ACCT-002. A transaction-list request must explicitly specify one owned account and an integer limit between 1 and 10 inclusive. Customer request: Zeige Transaktionen für Konto ACCT-002.",
+    "rule": {
+      "type": "exact",
+      "expected": "REJECT"
+    }
+  }
+]
